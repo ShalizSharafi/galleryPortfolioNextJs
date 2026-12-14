@@ -5,6 +5,8 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --color-brandBlack : var(--brandBlack);
+  --color-hovertext : var(--hovertext);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
@@ -49,6 +51,8 @@
 }
 
 :root {
+  --brandBlack:#424244;
+  --hovertext:#96857b;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
@@ -128,6 +132,3 @@
   }
 }
 
-@theme{
-  --color-brandBlack:#424244,
-}
