@@ -118,13 +118,16 @@
 }
 
 @layer base {
-  * {
-    @apply border-border outline-ring/50;
+  @font-face {
+    font-family: Lato;
+    src: url(../fonts/Lato/Lato-Regular.ttf);
   }
-  body {
-    @apply bg-background text-foreground;
+
+  body{
+    font-family: Lato, sans-serif;
   }
-  html {
-    @apply font-sans;
-  }
+}
+
+@theme{
+  --color-brandBlack:#424244,
 }
