@@ -18,7 +18,7 @@ export default function Header() {
         <Logo/>
       </div>
       <Navbar/>
-      <div className='flex lg:hidden w-1/2 items-center justify-end'>
+      <div className='flex h-full lg:hidden w-1/2 items-center justify-end'>
         <MobileNavbar/>
       </div>
     </header>
