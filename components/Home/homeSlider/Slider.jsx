@@ -20,7 +20,7 @@ export default function Slider() {
        },[emblaApi])
 
   return (
-     <div className='w-full justify-center flex flex-wrap gap-5 '>
+     <div className='w-full border-b justify-center flex flex-wrap gap-5 '>
        <div className="overflow-hidden  w-[90%] lg:w-3/4" ref={emblaRef}>
       <div className="flex">
         {images.map((image, index) => (
