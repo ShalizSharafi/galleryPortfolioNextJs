@@ -10,7 +10,7 @@ export default function MobileNavbar() {
        const socials = [PiInstagramLogo,PiLinkedinLogo,PiFacebookLogo]
   return (
     <Sheet>
-       <SheetTrigger className={`cursor-pointer`} asChild>
+       <SheetTrigger  render={<button className="cursor-pointer" />}>
                {/* //Whatever is inside sheettrigger, clicking it will open the Sheet/menu. */}
               <Menu stroke='#424244'/>
        </SheetTrigger>
