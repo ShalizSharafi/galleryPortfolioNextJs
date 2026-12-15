@@ -5,7 +5,7 @@ export default function AppShell({ children }) {
   return (
       <>
        <Header/>
-    <main className='mt-20 h-screen'>
+    <main className='mt-20 p-2.5 md:p-5 lg:p-10'>
       {children}
     </main>
 {/* //     footer  */}

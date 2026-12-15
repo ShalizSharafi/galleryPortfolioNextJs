@@ -59,7 +59,7 @@ function SheetContent({
       <SheetPrimitive.Popup
         data-slot="sheet-content"
         className={cn(
-  "fixed inset-0 z-50 flex flex-col bg-white transition-opacity duration-300 ease-in-out data-[starting-style]:opacity-0 data-[ending-style]:opacity-0",
+  "fixed inset-0 z-50 flex flex-col bg-white transition-opacity duration-400 ease-in-out data-[starting-style]:opacity-0 data-[ending-style]:opacity-0",
   className
 )}
         {...props}

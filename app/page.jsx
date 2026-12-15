@@ -1,3 +1,4 @@
+import HomeMain from '@/components/Home/HomeMainLayout/HomeMain';
 import React from 'react'
 
 export const metadata = {
@@ -7,9 +8,7 @@ export const metadata = {
 
 export default function page() {
   return (
-    <div>
-      {/* <h1>home page</h1> */}
-    </div>
+    <HomeMain/>
   )
 }
 
