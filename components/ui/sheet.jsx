@@ -22,7 +22,7 @@ function SheetTrigger({
 function SheetClose({
   ...props
 }) {
-  return <SheetPrimitive.Close data-slot="sheet-close" {...props} />
+  return <SheetPrimitive.Close data-slot="sheet-close" nativeButton={false} {...props} />
 }
 
 function SheetPortal({
@@ -59,7 +59,7 @@ function SheetContent({
       <SheetPrimitive.Popup
         data-slot="sheet-content"
         className={cn(
-  "fixed inset-0 z-50 w-full flex flex-col bg-white",
+  "fixed inset-0 z-50 flex flex-col bg-white transition-opacity duration-300 ease-in-out data-[starting-style]:opacity-0 data-[ending-style]:opacity-0",
   className
 )}
         {...props}

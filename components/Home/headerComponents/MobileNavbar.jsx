@@ -17,13 +17,12 @@ export default function MobileNavbar() {
 
        <SheetContent className={`w-full!  flex lg:hidden flex-wrap fixed h-full top-0 left-0 bg-white z-101`}>
 
-       <SheetClose asChild></SheetClose>
        <nav className='w-full flex-wrap gap-5  flex p-5 mt-20 '>
        <ul className='w-full  flex flex-wrap gap-5 '>
        {navItems.map((val,index)=>{
               return(
                      <li className='w-full flex items-center justify-center' key={index}>
-                            <Link href={val === 'Home' ? '/' : `/${val.toLocaleLowerCase().replaceAll(' ','-')}`} className='text-brandBlack hover:text-hovertext font-normal text-[15px] duartion-400'>{val}</Link>
+                            <SheetClose render={<Link href={val === 'Home' ? '/' : `/${val.toLocaleLowerCase().replaceAll(' ','-')}`} className='text-brandBlack hover:text-hovertext font-normal text-[15px] duartion-400'>{val}</Link>}/>
                      </li>
               )
        })}
@@ -34,9 +33,9 @@ export default function MobileNavbar() {
                      const Icon = val
                      return(
                             <li key={index} className='w-full flex items-center justify-center'>
-                                   <Link href={`#`}>
+                                   <SheetClose render={<Link href={`#`}>
                                     <Icon className='text-hovertext text-[19px] hover:text-brandBlack duration-400'/>
-                                   </Link>
+                                   </Link>}/>
                             </li>
                      )
               })}
@@ -46,3 +45,6 @@ export default function MobileNavbar() {
     </Sheet>
   )
 }
+
+/////wrapping links inside sheetclose so the navbar will automatically clse when click on an item inside the navabr. chadcn ui impacts/
+///chaning the style of the sheet, go inside sheet.jsx and change the style of sheetcomponent
