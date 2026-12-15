@@ -7,7 +7,7 @@ export default function Slider() {
        const [emblaRef, emblaApi] = useEmblaCarousel() //emblaref connects embla to the viewport//emblaApi lets sus control the slider programmatically
 
        const[currentSlider,setCurrentSlider] = useState(1) /// finsing which slide we're at
-       let images =['/slider/000000.JPG','/slider/000010.png','/slider/000020.webp',]
+       let images =['/slider/00.avif','/slider/20.avif','/slider/10.avif',]
 
        
 
