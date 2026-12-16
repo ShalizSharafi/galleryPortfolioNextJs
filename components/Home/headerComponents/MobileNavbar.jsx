@@ -17,7 +17,7 @@ export default function MobileNavbar() {
 
        <SheetContent className={`w-full!  flex lg:hidden flex-wrap fixed h-full top-0 left-0 bg-white z-101`}>
 
-       <nav className='w-full flex-wrap gap-5  flex p-5 mt-20 '>
+       <nav className='w-full flex-wrap gap-5 flex p-5 mt-20 '>
        <ul className='w-full  flex flex-wrap gap-5 '>
        {navItems.map((val,index)=>{
               return(
@@ -28,7 +28,7 @@ export default function MobileNavbar() {
        })}
        </ul>
 
-       <ul className='w-full flex flex-wrap   gap-5'>
+       <ul className='w-full flex flex-wrap gap-5'>
               {socials.map((val,index)=>{
                      const Icon = val
                      return(

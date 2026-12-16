@@ -13,7 +13,7 @@ export default function Header() {
     return () => removeEventListener('scroll',handleScroll)
   },[])
   return (
-    <header className='w-full h-20 fixed top-0 z-100 left-0 bg-white flex items-center justify-between px-2.5 lg:px-10 '>
+    <header className='w-full h-32   fixed top-0 z-100 left-0 bg-white flex items-center justify-between px-2.5 lg:px-10 '>
       <div className={`w-1/2  flex items-center h-full justify-start`}>
         <Logo/>
       </div>
