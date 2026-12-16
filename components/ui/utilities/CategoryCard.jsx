@@ -10,7 +10,7 @@ export default function CategoryCard() {
                                           <span>{cat.lable}</span>
                                           <h2 className='text-[36px] lg:text-[48px] font-[CrimsonText] capitalize text-brandBlack'>{cat.title}</h2>
                                          <span>
-                                           <Link className='w-fit border px-8 py-2.5 capitalize hover:bg-brandBlack/20 duration-400' href={`#`}>view work</Link>
+                                           <Link className='w-fit border px-8 py-2.5 capitalize hover:bg-brandBlack/20 duration-400 text-[14px]' href={`#`}>view work</Link>
                                          </span>
                                    </div>
                             )
