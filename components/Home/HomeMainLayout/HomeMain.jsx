@@ -4,7 +4,7 @@ import ProjectNavigation from '@/components/ui/utilities/ProjectNavigation'
 
 export default function HomeMain() {
   return (
-    <section className='w-full gap-14 lg:gap-25 flex-wrap mt-20 flex justify-center '>
+    <section className='w-full  gap-14 lg:gap-25 flex-wrap mt-20 flex justify-center '>
       <Slider/>
       <div className='w-full pb-10 lg:pb-20 flex justify-center items-center'>
         <ProjectNavigation/>
