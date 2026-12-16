@@ -1,5 +1,10 @@
 import HomeMain from '@/components/Home/HomeMainLayout/HomeMain';
 import React from 'react'
+import { client } from '@/sanity/lib/client';
+
+const query = `*[_type = 'project' && slug.current == $project][0]{
+
+}`
 
 export const metadata = {
   title: "Mehrnoush Kamand",
@@ -12,8 +17,7 @@ export default function page() {
   )
 }
 
-// import {Suspense} from 'react'
-// import { client } from '@/sanity/lib/client'
+
 
 // const query = `*[_type == "artwork"]{
 //   _id,
