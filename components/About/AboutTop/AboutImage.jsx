@@ -1,9 +1,8 @@
 import React from 'react'
-import Image from 'next/image'
 export default function AboutImage() {
   return (
-    <figure className='w-full flex items-center justify-center '>
-      <Image src={`/about/MehrnoushKamand.JPG`} alt='MehrnoushKamand' width={320} height={400}/>
+    <figure className='w-full h-100 lg:w-80 flex items-center justify-center '>
+      <img src="/about/MehrnoushKamand.JPG" alt="MehrnoushKamand" className='w-full h-full object-contain' />
     </figure>
   )
 }

@@ -4,7 +4,7 @@ const biographyStyle = 'text-brandBlack text-[15px] font-normal text-justify'
 export default function AboutBiography() {
   return (
     <>
-    <div className='w-full flex items-center justify-start '>
+    <div className='w-full  flex items-center justify-start '>
        <h2 className='text-2xl font-[CrimsonText] font-normal text-biographyTitle text-start '>Biography</h2>
     </div>
     <div className='w-full mt-5 flex flex-wrap gap-5  *:w-full'>
