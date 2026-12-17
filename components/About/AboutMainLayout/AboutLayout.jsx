@@ -4,7 +4,7 @@ import AboutBottom from '../AboutBottom/AboutBottom'
 
 export default function AboutLayout() {
   return (
-    <section className='w-full flex-wrap mt-32  sm:mt-20 gap-15 flex justify-center '>
+    <section className='w-full flex-wrap mt-32  sm:mt-16 gap-15 flex justify-center '>
       <AboutTop/>      
       <AboutBottom/>
     </section>
