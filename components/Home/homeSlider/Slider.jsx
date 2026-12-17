@@ -21,7 +21,7 @@ export default function Slider() {
 
   return (
      <div className='w-full justify-center flex flex-wrap gap-5 '>
-       <div className="overflow-hidden  w-[90%] lg:w-3/4 xl:w-5/6" ref={emblaRef}>
+       <div className="overflow-hidden w-[90%] " ref={emblaRef}>
       <div className="flex">
         {images.map((image, index) => (
           <div className="flex-[0_0_100%] h-55 sm:h-87.5 md:h-96 lg:h-125 min-w-0" key={index}>
