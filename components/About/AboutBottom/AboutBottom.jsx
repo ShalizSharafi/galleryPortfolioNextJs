@@ -19,7 +19,7 @@ export default function AboutBottom() {
   const collections = ['Art Gallery of Ontario, Toronto, Canada','Museum für Moderne Kunst, Frankfurt','Dallas Art Museum Collection, Dallas, USA','Foam Photography Museum Collection, Amsterdam, Netherlands']
 
   return (
-    <div className='w-full flex flex-wrap px-10 gap-20 lg:gap-0 lg:px-0 lg:w-5/6 '>
+    <div className='w-full flex flex-wrap gap-20 lg:gap-0 lg:w-5/6 '>
       <div className='w-full flex-wrap lg:w-[320px] flex   content-start gap-5'>
         <AboutDetails detailTopic='current Exhibitions' AboutDetails={currentExhibitions}/>
         <AboutDetails detailTopic='press' AboutDetails={press}/>
