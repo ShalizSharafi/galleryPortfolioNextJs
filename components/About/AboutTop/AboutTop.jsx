@@ -4,7 +4,7 @@ import AboutBiography from './AboutBiography'
 
 export default function AboutTop() {
   return (
-    <div className='w-full flex flex-wrap px-10 lg:px-0 lg:w-5/6 gap-10 lg:gap-0 '>
+    <div className='w-full flex flex-wrap px-10 lg:px-0 lg:w-5/6 gap-20 lg:gap-0 '>
        <div className='w-full lg:w-[320px] flex items-start justify-center'>
               <AboutImage/>
        </div>

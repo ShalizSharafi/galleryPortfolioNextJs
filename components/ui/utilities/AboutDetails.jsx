@@ -6,11 +6,11 @@ export default function AboutDetails({detailTopic,AboutDetails}) {
     <div className='w-full flex  '>
        <h3 className={`w-full font-bold capitalize flex   ${detailTopic === 'curriculum Vitae' ? 'font-[CrimsonText] text-biographyTitle text-2xl' :'text-[14px]'}`}>{detailTopic}</h3>
     </div>
-    <ul className={`w-full  flex flex-wrap ${detailTopic === 'education' ? 'gap-8' : 'gap-2.5'}`}>
+    <ul className={`w-full  flex flex-wrap ${detailTopic === 'education' ? 'gap-8' : 'gap-1'}`}>
       {
        AboutDetails.map((val,index)=>{
               return(
-                     <li key={index} className={`w-full duration-400 text-[14px] ${detailTopic === 'press' ? 'text-hovertext cursor-pointer hover:underline  list-disc list-inside ' :''}`}>
+                     <li key={index} className={`w-full duration-400 text-[14px] ${detailTopic === 'press' ? 'text-hovertext cursor-pointer hover:underline  list-disc list-inside marker:text-brandBlack' :''}`}>
                             {typeof val === 'object' ? Object.values(val).map((item,i)=>(
                                    <ul key={i} className='w-full flex flex-wrap  *:flex *:w-full *:text-start *:items-center *:justify-start'>
                                    <li>
