@@ -10,12 +10,12 @@ export default function AboutBottom() {
   const collections = ['Art Gallery of Ontario, Toronto, Canada','Museum für Moderne Kunst, Frankfurt','Dallas Art Museum Collection, Dallas, USA','Foam Photography Museum Collection, Amsterdam, Netherlands']
 
   return (
-    <div className='w-full flex flex-wrap px-10 lg:px-0 lg:w-5/6 gap-10 lg:gap-0'>
-      <div className='w-full flex-wrap lg:w-[320px] flex border gap-5  content-start'>
+    <div className='w-full flex flex-wrap px-10 gap-20 lg:gap-0 lg:px-0 lg:w-5/6 '>
+      <div className='w-full flex-wrap lg:w-[320px] flex border   content-start'>
         <AboutDetails detailTopic='current Exhibitions' AboutDetails={currentExhibitions}/>
         <AboutDetails detailTopic='press' AboutDetails={press}/>
       </div>
-      <div className='w-full gap-5 flex-wrap lg:w-[calc(100%-320px)] flex border content-start'>
+      <div className='w-full lg:pl-8 flex-wrap lg:w-[calc(100%-320px)] flex border content-start'>
         <AboutDetails detailTopic='curriculum Vitae' AboutDetails={curriculumVitae}/>
         <AboutDetails detailTopic='education' AboutDetails={education}/>
         <AboutDetails detailTopic='exhibitions' AboutDetails={exhibitions}/>

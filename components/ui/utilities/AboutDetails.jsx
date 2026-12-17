@@ -3,11 +3,13 @@ import React from 'react'
 export default function AboutDetails({detailTopic,AboutDetails}) {
   return (
     <>
-    <h3 className='w-full flex text-red-600'>{detailTopic}</h3>
-    <ul className='w-full gap-2.5 flex flex-wrap *:border'>
+    <div className='w-full flex border mb-8'>
+       <h3 className={`w-full font-bold capitalize flex   ${detailTopic === 'curriculum Vitae' ? 'font-[CrimsonText] text-biographyTitle text-2xl' :'text-[14px]'}`}>{detailTopic}</h3>
+    </div>
+    <ul className='w-full flex flex-wrap *:border'>
        {AboutDetails.map((val,index)=>{
               return(
-                     <li className='w-full' key={index}>
+                     <li className={`w-full duration-400 text-[14px] ${detailTopic === 'press' ? 'text-hovertext cursor-pointer hover:underline  list-disc ' :''}`} key={index}>
                             {val}
                      </li>
               )
