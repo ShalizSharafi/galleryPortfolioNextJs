@@ -6,7 +6,7 @@ export default function AppShell({ children }) {
   return (
       <>
        <Header/>
-    <main className='mt-12.5 p-2.5 md:p-5 pb-20 lg:p-10'>
+    <main className='mt-12.5 w-full max-w-7xl mx-auto  p-2.5 md:p-5 pb-20 lg:p-10'>
       {children}
     </main>
     <Footer/>
