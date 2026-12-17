@@ -20,11 +20,11 @@ export default function AboutBottom() {
 
   return (
     <div className='w-full flex flex-wrap gap-20 lg:gap-0 lg:w-5/6 '>
-      <div className='w-full flex-wrap lg:w-[320px] flex   content-start gap-5'>
+      <div className='w-full flex-wrap lg:w-[320px] flex  content-start gap-5 md:gap-0 lg:gap-5'>
         <AboutDetails detailTopic='current Exhibitions' AboutDetails={currentExhibitions}/>
         <AboutDetails detailTopic='press' AboutDetails={press}/>
       </div>
-      <div className='w-full lg:pl-8 flex-wrap lg:w-[calc(100%-320px)] flex  content-start gap-10 '>
+      <div className='w-full lg:pl-8 flex-wrap lg:w-[calc(100%-320px)] flex  content-start gap-10 md:gap-0 lg:gap-10 '>
         <AboutDetails detailTopic='curriculum Vitae' AboutDetails={curriculumVitae}/>
         <AboutDetails detailTopic='education' AboutDetails={education}/>
         <AboutDetails detailTopic='exhibitions' AboutDetails={exhibitions}/>

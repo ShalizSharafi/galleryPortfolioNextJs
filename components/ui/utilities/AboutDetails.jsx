@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function AboutDetails({detailTopic,AboutDetails}) {
   return (
-    <div className='w-full flex flex-wrap gap-8 '>
+    <div className='w-full md:w-1/2 lg:w-full flex flex-wrap gap-8 '>
     <div className='w-full flex  '>
        <h3 className={`w-full font-bold capitalize flex   ${detailTopic === 'curriculum Vitae' ? 'font-[CrimsonText] text-biographyTitle text-2xl' :'text-[14px]'}`}>{detailTopic}</h3>
     </div>
