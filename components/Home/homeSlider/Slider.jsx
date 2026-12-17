@@ -21,7 +21,7 @@ export default function Slider() {
 
   return (
      <div className='w-full justify-center flex flex-wrap gap-5 '>
-       <div className="overflow-hidden w-[90%] " ref={emblaRef}>
+       <div className="overflow-hidden w-full " ref={emblaRef}>
       <div className="flex">
         {images.map((image, index) => (
           <div className="flex-[0_0_100%] h-55 sm:h-87.5 md:h-96 lg:h-125 min-w-0" key={index}>
@@ -34,7 +34,7 @@ export default function Slider() {
         ))}
       </div>
     </div>
-    <div className='w-[90%] lg:w-3/4 flex items-center justify-between'>
+    <div className='w-full flex items-center justify-between'>
         <button className='cursor-pointer h-8 w-8 lg:h-12 lg:w-12 flex items-center justify-center ' onClick={()=> emblaApi?.scrollPrev()}>
               <ChevronLeft stroke='#424244' strokeWidth={1}   className='w-full h-full'/>
         </button>
