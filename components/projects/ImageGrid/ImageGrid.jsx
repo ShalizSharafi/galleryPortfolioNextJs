@@ -1,4 +1,5 @@
 'use client'
+import { motion } from 'motion/react'
 
 import { useArtworkStore } from '@/app/store/artworkStore'
 import React from 'react'
@@ -16,15 +17,31 @@ export default function ImageGrid({arts}) {
         gap: [20,20,20,20],
         media:[640,768,1024,1280]
       }}
+      // render={(art, index) => (
+      //   <img
+      //     key={art.id}
+      // src={art.image}
+      // alt={art.title}
+      //     className="w-full h-auto"
+      //     onClick={()=>setSelectedIndex(index)}
+      //   />
+      // )}
       render={(art, index) => (
-        <img
-          key={art.id}
-      src={art.image}
-      alt={art.title}
-          className="w-full h-auto"
-          onClick={()=>setSelectedIndex(index)}
-        />
-      )}
+  <motion.img
+    key={art.id ?? index}
+    src={art.image}
+    alt={art.title}
+    className="w-full h-auto"
+    initial={{ opacity: 0, y: 20 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true, amount: 0.15 }}
+    transition={{
+      duration: 0.7,
+      delay: (index % 3) * 0.12,
+      ease: [0.22, 1, 0.36, 1],
+    }}
+  />
+)}
     />
   )
 }
