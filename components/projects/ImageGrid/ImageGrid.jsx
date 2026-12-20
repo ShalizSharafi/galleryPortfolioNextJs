@@ -5,6 +5,7 @@ import { useArtworkStore } from '@/app/store/artworkStore'
 import React from 'react'
 import { Masonry } from 'react-plock'
 import { urlFor } from '@/sanity/lib/image'
+import Image from 'next/image'
 
 export default function ImageGrid({arts}) {
  
@@ -28,10 +29,12 @@ export default function ImageGrid({arts}) {
       //   />
       // )}
       render={(art, index) => (
-         <img
+         <Image
     key={art.id ?? index}
     src={urlFor(art.image).url()}
     alt={art.title}
+    width={800}
+    height={600}
     className="w-full h-auto"
     onClick={() => setSelectedIndex(index)}
   />
