@@ -4,6 +4,7 @@ import { motion } from 'motion/react'
 import { useArtworkStore } from '@/app/store/artworkStore'
 import React from 'react'
 import { Masonry } from 'react-plock'
+import { urlFor } from '@/sanity/lib/client'
 
 export default function ImageGrid({arts}) {
  
@@ -29,7 +30,7 @@ export default function ImageGrid({arts}) {
       render={(art, index) => (
   <motion.img
     key={art.id ?? index}
-    src={art.image}
+    src={urlFor(art.image).url()}
     alt={art.title}
     className="w-full h-auto"
     initial={{ opacity: 0, y: 20 }}

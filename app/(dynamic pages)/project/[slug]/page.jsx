@@ -1,9 +1,25 @@
-import React from 'react'
+import { artworkFetch } from '@/api/artworks'
+import ProjectLayout from '@/components/projects/projectsLayout/ProjectLayout'
+import { connection } from 'next/server'
+import React, { Suspense } from 'react'
 
-export default function page() {
+export async function Projects({params}) {
+  await connection()
+  const {slug} = await params
+  const data = await artworkFetch(slug)
+  console.log(data)
+
   return (
-    <div >
-      dynamic project page
-    </div>
+    <ProjectLayout arts={data} pageTitle={slug.toLowerCase().replaceAll('-', ' ')}/>
   )
 }
+
+export default function page({params}) {
+  return (
+   <Suspense fallback={<p>....loading</p>}>
+    <Projects params={params}/>
+   </Suspense>
+  )
+}
+
+// work on the fallback later

@@ -5,18 +5,20 @@ import { motion, AnimatePresence } from 'motion/react'
 export default function SelectedImage({src,alt}) {
   return (
     <AnimatePresence mode="wait">
-      <motion.div
+      <motion.figure
         key={src}
-    initial={{ opacity: 0 }}
-    animate={{ opacity: 1 }}
-    exit={{ opacity: 0 }}
-    transition={{ duration: 0.6, ease: 'linear' }}
+        className="border w-78.75"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        transition={{ duration: 0.6, ease: 'linear' }}
       >
-           <figure className=' border w-78.75'>
-           <Image src={src} alt={alt} width={300} height={400} className='w-full h-auto'/>
+           <figure className=' border w-78.75 h-100 flex items-center justify-center'>
+           <Image  src={src} alt={alt} width={300} height={400} className='w-full h-full object-contain'/>
           </figure>
-      </motion.div>
+      </motion.figure>
     </AnimatePresence>
   )
 }
 
+// current src is a Sanity image object, so we'll convert it to a URL before giving it to Next's <Image>. changing the url for sanity with urlFor(src).url(), it doest use the usual way
