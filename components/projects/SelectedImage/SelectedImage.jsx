@@ -7,13 +7,13 @@ export default function SelectedImage({src,alt}) {
     <AnimatePresence mode="wait">
       <motion.figure
         key={src}
-        className=" w-78.75 h-100 flex items-center justify-center"
+        className="h-100 flex items-center  justify-center"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
         transition={{ duration: 0.6, ease: 'linear' }}
       >
-           <Image loading="eager" src={src} alt={alt} width={300} height={400} className='w-full h-full object-contain'/>
+           <Image loading="eager" src={src} alt={alt} width={300} height={400} className='w-full h-full object-cover'/>
       </motion.figure>
     </AnimatePresence>
   )

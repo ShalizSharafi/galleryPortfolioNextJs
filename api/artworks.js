@@ -8,7 +8,15 @@ const query = `*[
       slug.current == $project
     ]._id
   )
-]`
+]{
+  title,
+  description,
+  image,
+  artists[]->{
+    name,
+    slug
+  }
+}`
 
 export async function artworkFetch(project){
        return client.fetch(query,{project})

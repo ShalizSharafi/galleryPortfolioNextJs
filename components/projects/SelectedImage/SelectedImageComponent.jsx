@@ -15,7 +15,7 @@ export default function SelectedImageComponent({componentWidth,arts}) {
       <div className='w-full flex justify-center  items-center md:justify-end md:w-1/2'>
         <SelectedImage src={urlFor(selected.image).url()} alt={selected.title}/>
       </div>
-      <SelectImageInfo title={selected.title} desc={selected.description}/>
+      <SelectImageInfo title={selected.title} artists={selected.artists} desc={selected.description}/>
     </div>
     <SelectControl arts={arts}/>
    </>
