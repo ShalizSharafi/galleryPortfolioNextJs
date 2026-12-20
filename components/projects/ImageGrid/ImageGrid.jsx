@@ -4,7 +4,7 @@ import { motion } from 'motion/react'
 import { useArtworkStore } from '@/app/store/artworkStore'
 import React from 'react'
 import { Masonry } from 'react-plock'
-import { urlFor } from '@/sanity/lib/client'
+import { urlFor } from '@/sanity/lib/image'
 
 export default function ImageGrid({arts}) {
  
