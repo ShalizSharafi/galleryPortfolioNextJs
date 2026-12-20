@@ -1,4 +1,5 @@
 import { artworkFetch } from '@/api/artworks'
+import { projectFetch } from '@/api/project'
 import ProjectLayout from '@/components/projects/projectsLayout/ProjectLayout'
 import { connection } from 'next/server'
 import React, { Suspense } from 'react'
@@ -6,11 +7,11 @@ import React, { Suspense } from 'react'
 export async function Projects({params}) {
   await connection()
   const {slug} = await params
-  const data = await artworkFetch(slug)
-  console.log(data)
-
+  const artworks = await artworkFetch(slug)
+  const project = await projectFetch(slug)
+  
   return (
-    <ProjectLayout arts={data} pageTitle={slug.toLowerCase().replaceAll('-', ' ')}/>
+    <ProjectLayout pageDesc={project.description}  arts={artworks} pageTitle={slug.toLowerCase().replaceAll('-', ' ')}/>
   )
 }
 

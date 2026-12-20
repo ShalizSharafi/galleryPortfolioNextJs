@@ -7,6 +7,7 @@ export default function SelectImageInfo({title,desc}) {
      <div className='w-full flex flex-wrap *:text-[14px] *:text-brandBlack *:w-full *:flex *:justify-center *:md:justify-start'>
       <p>{desc}</p>
       <p>{desc}</p>
+      <p>{desc}</p>
      </div>
     </div>
   )
