@@ -11,7 +11,7 @@ export default function SelectedImageComponent({componentWidth,arts}) {
        const selected = arts[selectedIndex]
   return (
    <>
-    <div className={`${componentWidth} *:border flex flex-wrap gap-12.5 md:gap-0 content-end  justify-center`}>
+    <div className={`${componentWidth}  flex flex-wrap gap-12.5 md:gap-0 content-end  justify-center`}>
       <div className='w-full  flex justify-center  items-center md:justify-end md:w-1/2'>
         <SelectedImage src={urlFor(selected.image).url()} alt={selected.title}/>
       </div>
