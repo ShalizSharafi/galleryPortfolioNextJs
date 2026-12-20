@@ -17,7 +17,13 @@ export const projectsType = defineType({
       type: 'slug',
       options: {source: 'title'},
       validation: (rule) => rule.required(),
-    }),  
+    }), 
+    defineField({
+  name: 'description',
+  title: 'Description',
+  type: 'text',
+  rows: 4,
+}), 
   ],
   preview: {
     select: {title: 'title'},
