@@ -2,13 +2,13 @@
 import useEmblaCarousel from 'embla-carousel-react'
 import React, { useEffect, useState } from 'react'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { urlFor } from '@/sanity/lib/image'
 
-export default function Slider() {
+export default function Slider({images}) {
        const [emblaRef, emblaApi] = useEmblaCarousel() //emblaref connects embla to the viewport//emblaApi lets sus control the slider programmatically
 
        const[currentSlider,setCurrentSlider] = useState(1) /// finsing which slide we're at
-       let images =['/slider/00.avif','/slider/20.avif','/slider/10.avif',]
-
+       
        
 
        useEffect(()=>{
@@ -26,7 +26,7 @@ export default function Slider() {
         {images.map((image, index) => (
           <div className="flex-[0_0_100%] h-55 sm:h-87.5 md:h-96 lg:h-125 min-w-0" key={index}>
             <img
-              src={image}
+              src={urlFor(image).width(1600).quality(80).url()}
               alt={`Slide ${index + 1}`}
               className="w-full h-full object-cover"
             />

@@ -1,15 +1,27 @@
+import { sliderFetch } from '@/api/slider';
 import HomeMain from '@/components/Home/HomeMainLayout/HomeMain';
-import React from 'react'
-
+import React, { Suspense } from 'react'
+import { connection } from 'next/server';
 
 export const metadata = {
   title: "Mehrnoush Kamand",
   description: "Home",
 };
 
+export  async function Home() {
+  await connection()
+  const slides = await sliderFetch()
+  return (
+    <HomeMain images={slides}/>
+  )
+}
+
+
 export default function page() {
   return (
-    <HomeMain/>
+   <Suspense fallback={<p>is loading</p>}>
+    <Home/>
+   </Suspense>
   )
 }
 
