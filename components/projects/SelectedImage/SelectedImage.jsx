@@ -7,7 +7,7 @@ export default function SelectedImage({src,alt}) {
     <AnimatePresence mode="wait">
       <motion.figure
         key={src}
-        className="flex items-center   justify-center"
+        className="flex items-center h-100  justify-center"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
