@@ -8,8 +8,8 @@ export default function ProjectLayout({arts,pageTitle,pageDesc}) {
   return (
     <section className='w-full flex flex-wrap'>
       <PageTitle pageTitle={pageTitle}/>
-      <PageDescription componentWidth='w-full' pageDesc={pageDesc}/>
-    <SelectedImageComponent arts={arts} componentWidth='w-full'/>
+      <PageDescription componentWidth='w-full lg:w-1/3' pageDesc={pageDesc}/>
+    <SelectedImageComponent arts={arts} componentWidth='w-full lg:w-2/3'/>
     <ImageGrid arts={arts}/>
     </section>
   )
