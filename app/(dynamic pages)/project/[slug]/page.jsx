@@ -11,7 +11,7 @@ export async function Projects({params}) {
   const project = await projectFetch(slug)
   
   return (
-    <ProjectLayout pageDesc={project.description}  arts={artworks} pageTitle={slug.toLowerCase().replaceAll('-', ' ')}/>
+    <ProjectLayout projectDesc={project.description}  arts={artworks} pageTitle={slug.toLowerCase().replaceAll('-', ' ')}/>
   )
 }
 

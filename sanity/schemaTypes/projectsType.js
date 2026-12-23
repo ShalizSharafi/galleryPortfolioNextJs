@@ -24,6 +24,18 @@ export const projectsType = defineType({
   type: 'text',
   rows: 4,
 }), 
+defineField({
+  name: 'date',
+  title: 'Date',
+  type: 'string',
+}),
+
+defineField({
+  name: 'place',
+  title: 'Place',
+  type: 'string',
+}),
+
   ],
   preview: {
     select: {title: 'title'},

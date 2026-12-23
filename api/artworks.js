@@ -8,14 +8,15 @@ const query = `*[
       slug.current == $project
     ]._id
   )
-]{
+] | order(order asc) {
   title,
   description,
   image,
   artists[]->{
     name,
     slug
-  }
+  },
+  order
 }`
 
 export async function artworkFetch(project){

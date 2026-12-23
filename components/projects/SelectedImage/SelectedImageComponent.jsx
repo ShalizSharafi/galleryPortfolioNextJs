@@ -15,7 +15,7 @@ console.log('selected:', selected)
   return (
    <>
     <div className={`${componentWidth}  flex flex-wrap gap-12.5 md:gap-0 content-end justify-center`}>
-      <div className='w-full flex  justify-center md:justify-start items-center md:w-1/2'>
+      <div className='w-full flex  justify-center md:justify-end  items-center md:w-1/2'>
         <SelectedImage src={urlFor(selected.image).url()} alt={selected.title}/>
       </div>
       <SelectImageInfo title={selected.title} artists={selected.artists} desc={selected.description}/>

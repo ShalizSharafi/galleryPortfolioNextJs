@@ -45,6 +45,11 @@ export const artworkType = defineType({
   of: [{type: 'reference', to: [{type: 'project'}]}],
   validation: (rule) => rule.unique(),
 }),
+defineField({
+  name: 'order',
+  title: 'Order',
+  type: 'number',
+}),
   ],
   preview: {
     select: {title: 'title', media: 'image'},
