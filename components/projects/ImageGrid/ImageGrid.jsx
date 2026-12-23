@@ -2,7 +2,7 @@
 import { motion } from 'motion/react'
 
 import { useArtworkStore } from '@/app/store/artworkStore'
-import React from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import { Masonry } from 'react-plock'
 import { urlFor } from '@/sanity/lib/image'
 import Image from 'next/image'
@@ -10,10 +10,37 @@ import Image from 'next/image'
 export default function ImageGrid({arts}) {
  
        const setSelectedIndex = useArtworkStore((state)=>state.setSelectedIndex)
+       const [visibleCount,setVisibleCount] = useState(15) //initial
+       const visibleArts = arts.slice(0, visibleCount)
+       const observerTarget = useRef(null) // the observer reference
+
+      useEffect(() => {
+  const target = observerTarget.current // we get the actual DOM element
+
+  if (!target || visibleCount >= arts.length) return // checking if the element exists and if we've displayed all artworks
+
+  const observer = new IntersectionObserver(
+    ([entry]) => {
+      if (entry.isIntersecting) {
+        setVisibleCount((current) => {
+          return Math.min(current + 15, arts.length)
+        })
+      }
+    },
+    { rootMargin: '300px' }
+  )
+
+  observer.observe(target) //tell the observer to watch target
+
+  return () => observer.disconnect() //We disconnect it when the effect is cleaned up
+}, [visibleCount, arts.length])
+
+        
+
 
   return (
     <Masonry
-      items={arts}
+      items={visibleArts}
       config={{
         columns: [2,3,3,3],
         gap: [20,20,20,20],
