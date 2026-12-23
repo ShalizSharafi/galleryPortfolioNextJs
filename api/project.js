@@ -1,7 +1,11 @@
 import { client } from "@/sanity/lib/client"
 
 const query = `*[_type == "project" && slug.current == $project][0]{
-title,description
+title,
+  description,
+  date,
+  place,
+  slug
 }`
 
 // means:

@@ -7,7 +7,7 @@ export default function SelectImageInfo({title,desc,artists=[]}) {
      <div className='w-full flex flex-wrap gap-1 *:text-[14px] *:text-brandBlack *:w-full *:flex  *:justify-start *:md:justify-start'>
       {artists.map((val)=>{
         return(
-          <p className='font-bold text-start ' key={val.slug.current}>{val.name}</p>
+          <p className='font-bold text-justify ' key={val.slug.current}>{val.name}</p>
         )
       })}
       <p>{desc}</p>
