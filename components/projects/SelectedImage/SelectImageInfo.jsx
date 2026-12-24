@@ -20,10 +20,10 @@ const isWidePack = isPack && aspectRatio > 1.1
      <div className='w-full flex flex-wrap gap-1 *:text-[14px] *:text-brandBlack *:w-full  *:flex  *:justify-start *:lg:justify-start'>
       {artists.map((val)=>{
         return(
-          <p className='font-bold text-justify ' key={val.slug.current}>{val.name}</p>
+          <p className='font-bold  ' key={val.slug.current}>{val.name}</p>
         )
       })}
-      <p className={`lg:w-3/4!`}>{desc}</p>
+      <p className={` text-justify ${isWidePack ? 'lg:w-1/2!' : 'w-full'}`}>{desc}</p>
      </div>
     </div>
   )

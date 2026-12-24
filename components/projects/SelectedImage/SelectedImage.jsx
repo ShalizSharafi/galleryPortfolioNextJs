@@ -1,8 +1,18 @@
+'use client'
 import React from 'react'
 import Image from 'next/image'
 import { motion, AnimatePresence } from 'motion/react'
+import { useArtworkStore } from '@/app/store/artworkStore'
 
-export default function SelectedImage({src,alt}) {
+
+export default function SelectedImage({src,alt,arts}) {
+
+  const selectedIndex = useArtworkStore((state) => state.selectedIndex)
+  const selected = arts[selectedIndex]
+  
+const aspectRatio = selected?.image?.asset?.metadata?.dimensions?.aspectRatio
+const isWide = aspectRatio > 1.3
+
   return (
     <AnimatePresence mode="wait">
       <motion.figure
@@ -13,7 +23,7 @@ export default function SelectedImage({src,alt}) {
         exit={{ opacity: 0 }}
         transition={{ duration: 0.6, ease: 'linear' }}
       >
-           <Image loading="eager" src={src} alt={alt} width={300} height={400} className='w-full h-full  object-cover md:object-contain'/>
+           <Image loading="eager" src={src} alt={alt} width={300} height={400} className={`w-full h-full  object-cover  ${isWide ? 'md:object-cover' :'md:object-contain'}`}/>
       </motion.figure>
     </AnimatePresence>
   )

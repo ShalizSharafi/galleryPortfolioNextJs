@@ -37,7 +37,7 @@ const displayedImage = selectedPackImage || selected
             // the children pack
             <div className='w-full flex flex-wrap gap-5 lg:gap-0 items-center justify-center '>
               {/* Children */}
-              <div className={`w-full  ${isWidePack ? 'sm:w-2/3 sm:order-1 md:order-0 md:w-1/3' : 'md:w-1/2'} sm:pr-5 md:pr-0 lg:pr-5`}>
+              <div className={`w-full md:pb-5  ${isWidePack ? 'sm:w-2/3 sm:order-1 md:order-0 md:w-1/3' : 'md:w-1/2'} sm:pr-5 md:pr-0 lg:pr-5`}>
   <Masonry
     items={[selected, ...selected.children]}
     config={{
@@ -70,7 +70,7 @@ const displayedImage = selectedPackImage || selected
 
                 {/* thumbnail */}
               <div className={`w-full  flex items-center justify-center md:justify-start md:w-1/2 ${isWidePack ? ' sm:w-fit sm:order-0 md:order-1' :''}`}>
-                <SelectedImage
+                <SelectedImage arts={arts}
                 src={urlFor(displayedImage.image).url()}
                 alt={displayedImage.title}
               />
@@ -81,7 +81,7 @@ const displayedImage = selectedPackImage || selected
 
             // normal
             <SelectedImage
-            
+              arts={arts}
               src={urlFor(selected.image).url()}
               alt={selected.title}
             />
