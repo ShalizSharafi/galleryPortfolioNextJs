@@ -17,13 +17,13 @@ const isWidePack = isPack && aspectRatio > 1.1
       ? 'w-full'
       : selected?.children?.length > 0 ? 'lg:w-1/3 md:pl-0 lg:pl-5': 'w-full md:w-1/2 md:pl-5'}`}>
      <h3 className=' font-[CrimsonText] flex items-center  capitalize lg:text-start text-brandBlack justify-start w-full  text-[24px]'>{title}</h3>
-     <div className='w-full flex flex-wrap gap-1 *:text-[14px] *:text-brandBlack *:w-full *:flex  *:justify-start *:lg:justify-start'>
+     <div className='w-full flex flex-wrap gap-1 *:text-[14px] *:text-brandBlack *:w-full  *:flex  *:justify-start *:lg:justify-start'>
       {artists.map((val)=>{
         return(
           <p className='font-bold text-justify ' key={val.slug.current}>{val.name}</p>
         )
       })}
-      <p className={``}>{desc}</p>
+      <p className={`lg:w-3/4!`}>{desc}</p>
      </div>
     </div>
   )

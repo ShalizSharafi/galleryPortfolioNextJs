@@ -20,6 +20,11 @@ const isPack = selected?.children?.length > 0
 const aspectRatio = selected?.image?.asset?.metadata?.dimensions?.aspectRatio
 const isWidePack = isPack && aspectRatio > 1.5
 
+const selectedPackImage = useArtworkStore((state)=>state.selectedPackImage)
+const setSelectedPackImage = useArtworkStore((state)=>state.setSelectedPackImage)
+
+const displayedImage = selectedPackImage || selected
+
   return (
     <>
       <div
@@ -54,6 +59,7 @@ const isWidePack = isPack && aspectRatio > 1.5
         alt={child.title}
         width={300}
         height={300}
+        onClick={() => setSelectedPackImage(child)}
         className="w-full h-auto object-contain cursor-pointer"
       />
       </motion.div>
@@ -65,8 +71,8 @@ const isWidePack = isPack && aspectRatio > 1.5
                 {/* thumbnail */}
               <div className={`w-full  flex items-center justify-center md:justify-start md:w-1/2 ${isWidePack ? ' sm:w-fit sm:order-0 md:order-1' :''}`}>
                 <SelectedImage
-                src={urlFor(selected.image).url()}
-                alt={selected.title}
+                src={urlFor(displayedImage.image).url()}
+                alt={displayedImage.title}
               />
               </div>
             </div>
