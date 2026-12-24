@@ -9,7 +9,12 @@ export async function Projects({params}) {
   const {slug} = await params
   const artworks = await artworkFetch(slug)
   const project = await projectFetch(slug)
-  console.log(artworks)
+  console.log(
+  artworks.map((art) => ({
+    title: art.title,
+    children: art.children,
+  }))
+)
   
   return (
     <ProjectLayout projectDesc={project.description}  arts={artworks} pageTitle={slug.toLowerCase().replaceAll('-', ' ')} projectDate={project.date} ProjectLocation={project.place}/>
