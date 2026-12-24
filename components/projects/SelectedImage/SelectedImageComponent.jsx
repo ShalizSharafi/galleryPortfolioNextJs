@@ -9,9 +9,7 @@ import { urlFor } from '@/sanity/lib/image'
 export default function SelectedImageComponent({componentWidth,arts}) {
        const selectedIndex = useArtworkStore((state)=>state.selectedIndex)
        const selected = arts[selectedIndex]
-       console.log('arts:', arts)
-console.log('selectedIndex:', selectedIndex)
-console.log('selected:', selected)
+       
   return (
    <>
     <div className={`${componentWidth}  flex flex-wrap gap-12.5 md:gap-0 content-end justify-center`}>

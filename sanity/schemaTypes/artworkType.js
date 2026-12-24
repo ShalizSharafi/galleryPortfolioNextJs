@@ -50,6 +50,18 @@ defineField({
   title: 'Order',
   type: 'number',
 }),
+defineField({
+  name: 'children',
+  title: 'Pack Children',
+  type: 'array',
+  of: [
+    {
+      type: 'reference',
+      to: [{type: 'artwork'}],
+    },
+  ],
+  validation: (rule) => rule.unique(),
+}),
   ],
   preview: {
     select: {title: 'title', media: 'image'},

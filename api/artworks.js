@@ -16,8 +16,36 @@ const query = `*[
     name,
     slug
   },
-  order
+  order,
+  children[]->{
+    title,
+    description,
+    image,
+    artists[]->{
+      name,
+      slug
+    },
+    order
+  }
 }`
+////the query gives us children: 
+// [
+//   {
+//     title: "Child 1",
+//     image: {...},
+//     artists: [...]
+//   },
+//   {
+//     title: "Child 2",
+//     image: {...},
+//     artists: [...]
+//   },
+//   {
+//     title: "Child 3",
+//     image: {...},
+//     artists: [...]
+//   }
+// ]
 
 export async function artworkFetch(project){
        return client.fetch(query,{project})
