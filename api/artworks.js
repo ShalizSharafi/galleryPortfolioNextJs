@@ -15,7 +15,19 @@ const query = `*[
 ] | order(order asc) {
   title,
   description,
-  image,
+  image {
+    ...,
+    asset->{
+      _id,
+      metadata {
+        dimensions {
+          width,
+          height,
+          aspectRatio
+        }
+      }
+    }
+  },
   artists[]->{
     name,
     slug
@@ -24,7 +36,19 @@ const query = `*[
   children[]->{
     title,
     description,
-    image,
+    image {
+      ...,
+      asset->{
+        _id,
+        metadata {
+          dimensions {
+            width,
+            height,
+            aspectRatio
+          }
+        }
+      }
+    },
     artists[]->{
       name,
       slug

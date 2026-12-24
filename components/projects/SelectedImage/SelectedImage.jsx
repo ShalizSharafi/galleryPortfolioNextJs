@@ -13,7 +13,7 @@ export default function SelectedImage({src,alt}) {
         exit={{ opacity: 0 }}
         transition={{ duration: 0.6, ease: 'linear' }}
       >
-           <Image loading="eager" src={src} alt={alt} width={300} height={400} className='w-full h-full  object-cover'/>
+           <Image loading="eager" src={src} alt={alt} width={300} height={400} className='w-full h-full  object-cover md:object-contain'/>
       </motion.figure>
     </AnimatePresence>
   )
