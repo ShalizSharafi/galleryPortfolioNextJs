@@ -35,9 +35,9 @@ const displayedImage = selectedPackImage || selected
           {selected.children?.length > 0 ? (
             
             // the children pack
-            <div className='w-full flex flex-wrap gap-5 lg:gap-0 items-center justify-center '>
+            <div className={`w-full flex flex-wrap gap-5 lg:gap-0 items-center justify-center ${isWidePack ? 'mb-5' : ''}`}>
               {/* Children */}
-              <div className={`w-full md:pb-5  ${isWidePack ? 'sm:w-2/3 sm:order-1 md:order-0 md:w-1/3' : 'md:w-1/2'} sm:pr-5 md:pr-0 lg:pr-5`}>
+              <div className={`w-full ${isWidePack ? 'sm:w-2/3 sm:order-1 md:order-0 md:w-1/3 ' : 'md:w-1/2'} sm:pr-5 md:pr-0 lg:pr-5`}>
   <Masonry
     items={[selected, ...selected.children]}
     config={{

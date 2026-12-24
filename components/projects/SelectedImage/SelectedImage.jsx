@@ -11,7 +11,8 @@ export default function SelectedImage({src,alt,arts}) {
   const selected = arts[selectedIndex]
   
 const aspectRatio = selected?.image?.asset?.metadata?.dimensions?.aspectRatio
-const isWide = aspectRatio > 1.3
+const isWide = aspectRatio > 1.1
+const isNotPacked = selected.children
 
   return (
     <AnimatePresence mode="wait">
@@ -23,7 +24,7 @@ const isWide = aspectRatio > 1.3
         exit={{ opacity: 0 }}
         transition={{ duration: 0.6, ease: 'linear' }}
       >
-           <Image loading="eager" src={src} alt={alt} width={300} height={400} className={`w-full h-full  object-cover  ${isWide ? 'md:object-cover' :'md:object-contain'}`}/>
+           <Image loading="eager" src={src} alt={alt} width={300} height={400} className={`w-full h-full  object-cover  ${isWide && !isNotPacked ? 'md:object-cover' :'md:object-contain'}`}/>
       </motion.figure>
     </AnimatePresence>
   )
