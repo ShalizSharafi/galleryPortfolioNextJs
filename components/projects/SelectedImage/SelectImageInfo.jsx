@@ -12,7 +12,7 @@ const aspectRatio = selected?.image?.asset?.metadata?.dimensions?.aspectRatio
 const isWidePack = isPack && aspectRatio > 1.1
 
   return (
-    <div className={`py-5 flex flex-wrap content-end *:w-full *:flex *:items-center gap-5 lg:gap-7.5 ${
+    <div className={`pt-5  flex flex-wrap content-end *:w-full *:flex *:items-center gap-5 lg:gap-7.5 ${
     isWidePack
       ? 'w-full'
       : selected?.children?.length > 0 ? 'lg:w-1/3 md:pl-0 lg:pl-5': 'w-full md:w-1/2 md:pl-5'}`}>

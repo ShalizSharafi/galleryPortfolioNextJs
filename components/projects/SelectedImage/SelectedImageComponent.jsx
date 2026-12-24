@@ -9,6 +9,8 @@ import SelectedImage from './SelectedImage'
 import SelectControl from '../SelectControl/SelectControl'
 import { urlFor } from '@/sanity/lib/image'
 import { Masonry } from 'react-plock'
+import { motion } from 'motion/react'
+
 
 export default function SelectedImageComponent({ componentWidth, arts }) {
   const selectedIndex = useArtworkStore((state) => state.selectedIndex)
@@ -38,14 +40,24 @@ const isWidePack = isPack && aspectRatio > 1.5
       gap: [20, 20, 20, 20],
       media: [640, 768, 1024, 1280],
     }}
-    render={(child) => (
-      <Image
+    render={(child,index) => (
+      <motion.div initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{
+                duration: 0.7,
+                delay: (index % 3) * 0.12,
+                ease: [0.22, 1, 0.36, 1],
+              }}>
+         <Image
         src={urlFor(child.image).width(300).url()}
         alt={child.title}
         width={300}
         height={300}
         className="w-full h-auto object-contain cursor-pointer"
       />
+      </motion.div>
+      
     )}
   />
 </div>
