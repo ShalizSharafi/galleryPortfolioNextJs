@@ -74,7 +74,7 @@ export default function ImageGrid({ arts }) {
                 alt={art.title}
                 width={800}
                 height={600}
-                className="w-full h-auto cursor-pointer"
+                className="w-full h-auto cursor-pointer "
                 onClick={() => {
                   console.log(
                     'clicked:',

@@ -24,7 +24,7 @@ const isNotPacked = selected.children
         exit={{ opacity: 0 }}
         transition={{ duration: 0.6, ease: 'linear' }}
       >
-           <Image loading="eager" src={src} alt={alt} width={300} height={400} className={`w-full h-full  object-cover  ${isWide && !isNotPacked ? 'md:object-cover' :'md:object-contain'}`}/>
+           <Image loading="eager" src={src} alt={alt} width={300} height={400} className={`w-full h-full  object-contain  ${isWide && !isNotPacked ? 'md:object-cover' :'md:object-contain'}`}/>
       </motion.figure>
     </AnimatePresence>
   )
