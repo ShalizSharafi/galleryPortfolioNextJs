@@ -8,7 +8,7 @@ export default function AboutTop() {
        <div className='w-full lg:w-[320px] flex items-start justify-center'>
               <AboutImage/>
        </div>
-       <div className='w-full lg:pl-8 lg:w-[calc(100%-320px)] flex flex-wrap content-start justify-start'>
+       <div className='w-full lg:pl-8 lg:w-[calc(100%-320px)] flex flex-wrap content-between justify-start'>
        <AboutBiography/>
        </div>
     </div>
