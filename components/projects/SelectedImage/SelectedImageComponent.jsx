@@ -19,18 +19,20 @@ export default function SelectedImageComponent({ componentWidth, arts }) {
 const isPack = selected?.children?.length > 0
 const aspectRatio = selected?.image?.asset?.metadata?.dimensions?.aspectRatio
 const isWidePack = isPack && aspectRatio > 1.5
+const isWide = aspectRatio > 1.1
 
 const selectedPackImage = useArtworkStore((state)=>state.selectedPackImage)
 const setSelectedPackImage = useArtworkStore((state)=>state.setSelectedPackImage)
 
 const displayedImage = selectedPackImage || selected
+//either the pack thumbnail image or the normal selected picture
 
   return (
     <>
       <div
-        className={`${componentWidth} flex flex-wrap gap-12.5 md:gap-0 content-end justify-center`}
+        className={`${componentWidth} flex flex-wrap gap-12.5 md:gap-0 content-end items-end justify-center`}
       >
-        <div className={`w-full  flex justify-center md:justify-end items-center  ${isWidePack ? 'md:w-full' : isPack ? 'lg:w-2/3' : 'md:w-1/2'}`}>
+        <div className={`w-full  flex justify-center md:justify-end  ${isWide && !isPack ? 'items-end' : 'items-center'} ${isWidePack ?'md:w-full': isPack ? 'lg:w-2/3' : 'md:w-1/2'}`}>
 
           {selected.children?.length > 0 ? (
             

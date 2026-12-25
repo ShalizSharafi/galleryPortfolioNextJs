@@ -11,20 +11,23 @@ export default function SelectedImage({src,alt,arts}) {
   const selected = arts[selectedIndex]
   
 const aspectRatio = selected?.image?.asset?.metadata?.dimensions?.aspectRatio
-const isWide = aspectRatio > 1.1
-const isNotPacked = selected.children
+const isWide = aspectRatio >= 1.1
+const isNotPacked = !selected?.children?.length
+
+const isSquared = aspectRatio >= 0.9 && aspectRatio <= 1.1
+
 
   return (
     <AnimatePresence mode="wait">
       <motion.figure
         key={src}
-        className="flex items-center h-100  justify-center"
+        className={`flex justify-center self-end ${(isWide || isSquared) && isNotPacked ? 'h-auto' :'h-100'}`}
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
         transition={{ duration: 0.6, ease: 'linear' }}
       >
-           <Image loading="eager" src={src} alt={alt} width={300} height={400} className={`w-full h-full  object-contain  ${isWide && !isNotPacked ? 'md:object-cover' :'md:object-contain'}`}/>
+           <Image loading="eager" src={src} alt={alt} width={300} height={400} className={`w-full object-contain  ${(isWide || isSquared) && isNotPacked ? ' h-auto' :' h-full'}`}/>
       </motion.figure>
     </AnimatePresence>
   )
