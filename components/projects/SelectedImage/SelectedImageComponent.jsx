@@ -20,6 +20,8 @@ const isPack = selected?.children?.length > 0
 const aspectRatio = selected?.image?.asset?.metadata?.dimensions?.aspectRatio
 const isWidePack = isPack && aspectRatio > 1.5
 const isWide = aspectRatio > 1.1
+const isSquaredPack = isPack && (aspectRatio >= 0.9 && aspectRatio <= 1.1)
+
 
 const selectedPackImage = useArtworkStore((state)=>state.selectedPackImage)
 const setSelectedPackImage = useArtworkStore((state)=>state.setSelectedPackImage)
@@ -30,16 +32,16 @@ const displayedImage = selectedPackImage || selected
   return (
     <>
       <div
-        className={`${componentWidth} flex flex-wrap gap-12.5 md:gap-0 content-end items-end justify-center`}
+        className={`${componentWidth} flex flex-wrap gap-8 md:gap-0 content-end items-end justify-center`}
       >
         <div className={`w-full  flex justify-center md:justify-end  ${isWide && !isPack ? 'items-end' : 'items-center'} ${isWidePack ?'md:w-full': isPack ? 'lg:w-2/3' : 'md:w-1/2'}`}>
 
-          {selected.children?.length > 0 ? (
+          {isPack? (
             
             // the children pack
-            <div className={`w-full flex flex-wrap gap-5 lg:gap-0 items-center justify-center ${isWidePack ? 'mb-5' : ''}`}>
+            <div className={`w-full  flex flex-wrap gap-5 lg:gap-0 items-center justify-center `}>
               {/* Children */}
-              <div className={`w-full ${isWidePack ? 'sm:w-2/3 sm:order-1 md:order-0 md:w-1/3 ' : 'md:w-1/2'} sm:pr-5 md:pr-0 lg:pr-5`}>
+              <div className={`w-3/4 sm:w-2/3  ${isWidePack || isSquaredPack ? ' sm:order-1 md:order-0 md:w-1/3' : 'md:w-1/2'}  md:pr-0 lg:pr-5`}>
   <Masonry
     items={[selected, ...selected.children]}
     config={{
@@ -71,7 +73,7 @@ const displayedImage = selectedPackImage || selected
 </div>
 
                 {/* thumbnail */}
-              <div className={`w-full  flex items-center justify-center md:justify-start md:w-1/2 ${isWidePack ? ' sm:w-fit sm:order-0 md:order-1' :''}`}>
+              <div className={`w-full  flex items-center justify-center lg:justify-start md:w-1/2 ${isWidePack ? ' sm:w-fit sm:order-0 md:order-1' :''}`}>
                 <SelectedImage arts={arts}
                 src={urlFor(displayedImage.image).url()}
                 alt={displayedImage.title}
