@@ -5,7 +5,7 @@ export default function AboutBiography() {
   return (
     <>
     <div className='w-full  flex items-center justify-start '>
-       <h2 className='text-2xl font-[CrimsonText] font-normal text-biographyTitle text-start '>Biography</h2>
+       <h2 className='text-2xl font-[CrimsonText] font-normal text-biographyTitle text-start '>My Curatorial Vision</h2>
     </div>
     <div className='w-full mt-5 flex flex-wrap gap-5  *:w-full'>
     <p className={biographyStyle}>My curatorial practice is rooted in creating spaces where imagination becomes an active, transforma-
