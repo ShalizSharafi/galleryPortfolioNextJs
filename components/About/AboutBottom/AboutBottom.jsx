@@ -5,7 +5,7 @@ export default function AboutBottom() {
   const currentExhibitions = ['-']
   const press = ['-']
 
-  const curriculumVitae = ['Born 1989, Tehran, Iran','Email: kamandvisions@gmail.com','Phone: +98 912 888 2448']
+  const curriculumVitae = ['Born 1989, Tehran, Iran','Email: kamandvisions@gmail.com']
   const education = [
   {
     license: 'M.A. in Illustration',
@@ -47,11 +47,11 @@ export default function AboutBottom() {
       <div className='w-full lg:pl-8 flex-wrap lg:w-[calc(100%-320px)] flex  content-start gap-10 md:gap-0 md:*:pb-10 lg:*:pb-0 lg:gap-10 order-0 lg:order-1'>
         <AboutDetails detailTopic='curriculum Vitae' AboutDetails={curriculumVitae}/>
         <AboutDetails detailTopic='education' AboutDetails={education}/>
-        <AboutDetails detailTopic='Professional Experience (Selected)' AboutDetails={selected}/>
-        <AboutDetails detailTopic='Training & Certifications' AboutDetails={certifications}/>
-        <AboutDetails detailTopic='Fields of Work' AboutDetails={fields}/>
-        <AboutDetails detailTopic='Languages' AboutDetails={languages}/>
-        <AboutDetails detailTopic='Skills' AboutDetails={skills}/>
+        {/* <AboutDetails detailTopic='Professional Experience (Selected)' AboutDetails={selected}/> */}
+        {/* <AboutDetails detailTopic='Training & Certifications' AboutDetails={certifications}/> */}
+        {/* <AboutDetails detailTopic='Fields of Work' AboutDetails={fields}/> */}
+        {/* <AboutDetails detailTopic='Languages' AboutDetails={languages}/> */}
+        {/* <AboutDetails detailTopic='Skills' AboutDetails={skills}/> */}
       </div>
     </div>
   )

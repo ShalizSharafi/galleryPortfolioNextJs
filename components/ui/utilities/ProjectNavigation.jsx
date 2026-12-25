@@ -11,9 +11,9 @@ export default function ProjectNavigation() {
               <div className='w-full justify-around px-20 gap-20 md:gap-0 flex flex-wrap '>
                      {projectsTitles.map((p,i)=>{
                             return(
-                                   <div key={i} className='w-1/2 md:w-1/4 grow   flex flex-wrap *:flex gap-5 *:items-center *:justify-center  *:w-full'>
+                                   <div key={i} className='w-1/2 md:w-1/4 grow  flex flex-wrap *:flex gap-2.5 lg:gap-5  *:items-center *:justify-center  *:w-full'>
                                           <span>{p.lable}</span>
-                                          <h4 className='text-[20px] lg:text-[26px] text-center font-bold font-[CrimsonText] capitalize text-brandBlack'>{p.title}</h4>
+                                          <h4 className='text-[16px] md:text-[20px] lg:text-[26px] text-center font-bold font-[CrimsonText] capitalize text-brandBlack'>{p.title}</h4>
                                          <ClickableLinks href={`/project/${p.slug}`} linkName='view work'/>
                                    </div>
                             )
