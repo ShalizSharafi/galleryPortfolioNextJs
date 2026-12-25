@@ -4,7 +4,7 @@ export default function AboutDetails({detailTopic,AboutDetails}) {
   return (
     <div className='w-full content-start md:w-1/2 lg:w-full flex flex-wrap gap-8 '>
     <div className='w-full flex  '>
-       <h3 className={`w-full font-bold capitalize flex   ${detailTopic === 'curriculum Vitae'  ? 'font-[CrimsonText] text-biographyTitle text-2xl' :'text-[14px]'}`}>{detailTopic}</h3>
+       <h3 className={`w-full font-bold capitalize flex   ${detailTopic === 'curriculum Vitae'  ? ' text-biographyTitle text-2xl' :'text-[14px]'}`}>{detailTopic}</h3>
     </div>
     <ul className={`w-full   flex flex-wrap ${detailTopic === 'education'  || detailTopic ===  'Professional Experience (Selected)' ? 'gap-8' : 'gap-1'}`}>
       {

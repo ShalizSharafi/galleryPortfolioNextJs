@@ -5,8 +5,8 @@ export default function AboutBiography() {
   return (
     <>
     <div className='w-full  *:w-full flex-wrap flex items-center justify-start '>
-       <h2 className='text-2xl font-[CrimsonText] font-normal text-biographyTitle text-start font-bold '>Mehrnoush Kamand</h2>
-       <h3 className='text-xl font-[CrimsonText] font-normal text-biographyTitle text-start '>Independent Curator & Researcher</h3>
+       <h2 className='text-2xl  text-biographyTitle text-start font-bold '>Mehrnoush Kamand</h2>
+       <h3 className='text-xl  font-normal text-biographyTitle text-start '>Independent Curator & Researcher</h3>
     </div>
      <div className='w-full  flex items-center justify-start '>
        
