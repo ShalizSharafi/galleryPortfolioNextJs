@@ -18,7 +18,7 @@ const isWidePack = isPack && aspectRatio > 1.1
       : selected?.children?.length > 0 ? 'lg:w-1/3 md:pl-0 lg:pl-5': 'w-full md:w-1/2 md:pl-5'}`}>
      {artists.map((val)=>{
       return(
-        <h3 key={val.slug.current} className=' flex items-center  capitalize lg:text-start text-brandBlack justify-start w-full  text-[24px]'>{val.name}</h3>
+        <h3 key={val.slug.current} className=' flex items-center  capitalize lg:text-start text-brandBlack justify-start w-full text-[20px]  lg:text-[24px]'>{val.name}</h3>
       )
      })}
      <div className='w-full flex flex-wrap gap-1 *:text-[14px] *:text-brandBlack *:w-full  *:flex  *:justify-start *:lg:justify-start'>
