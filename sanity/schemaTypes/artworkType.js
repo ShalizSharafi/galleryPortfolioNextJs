@@ -36,7 +36,6 @@ export const artworkType = defineType({
       name: 'description',
       title: 'Description',
       type: 'text',
-      validation: (rule) => rule.required(),
     }),
     defineField({
     name: 'projects',
