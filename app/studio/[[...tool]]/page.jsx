@@ -15,10 +15,9 @@ import config from '../../../sanity.config'
 export { metadata, viewport } from 'next-sanity/studio'
 
 export default function StudioPage() {
-  const isStudio = true
   return (
-    <div isStudio={isStudio} className='mt-28 w-full fixed top-0 left-0'>
+   
       <NextStudio config={config} />
-    </div>
+   
   )
 }
