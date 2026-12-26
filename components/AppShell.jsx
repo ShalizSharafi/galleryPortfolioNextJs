@@ -1,10 +1,10 @@
 'use client'
-import React from 'react'
+import React, { Suspense } from 'react'
 import Header from './Home/headerComponents/Header'
 import Footer from './footer/Footer'
 import { usePathname } from 'next/navigation'
 
-export default function AppShell({ children }) {
+export function AppShellContent({ children }) {
   const pathname = usePathname()
   if(pathname.startsWith('/studio')){
     return children
@@ -19,6 +19,16 @@ export default function AppShell({ children }) {
       </>
   )
 }
+
+
+export default function AppShell({children}) {
+  return (
+    <Suspense fallback={null}>
+      <AppShellContent>{children}</AppShellContent>
+    </Suspense>
+  )
+}
+
 
 
 // mt-12.5
