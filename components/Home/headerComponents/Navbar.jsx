@@ -3,7 +3,7 @@ import Link from 'next/link'
 import React from 'react'
 import { PiInstagramLogo, PiLinkedinLogo, PiFacebookLogo } from 'react-icons/pi'
 export default function Navbar() {
-  const navItems = ['Home', 'About', 'Represented Artists', 'Contact']
+  const navItems = ['Home', 'About', 'Represented Artists', 'Contact', 'Projects']
   const socials = [PiInstagramLogo,PiLinkedinLogo,PiFacebookLogo]
   return (
     <nav className={`hidden lg:flex w-1/2 h-full  items-center `}>
