@@ -8,7 +8,7 @@ import { urlFor } from '@/sanity/lib/image'
 import Image from 'next/image'
 import { LoaderCircle } from 'lucide-react'
 
-export default function ImageGrid({ arts }) {
+export default function ImageGrid({ arts, selectedArtworkRef }) {
   const setSelectedIndex = useArtworkStore(
     (state) => state.setSelectedIndex
   )
@@ -76,14 +76,13 @@ export default function ImageGrid({ arts }) {
                 height={600}
                 className="w-full h-auto cursor-pointer "
                 onClick={() => {
-                  console.log(
-                    'clicked:',
-                    art.title,
-                    'index:',
-                    index
-                  )
-                  setSelectedIndex(index)
-                }}
+  setSelectedIndex(index)
+
+  selectedArtworkRef.current?.scrollIntoView({
+    behavior: 'smooth',
+    block: 'start',
+  })
+}}
               />
             </motion.div>
           )

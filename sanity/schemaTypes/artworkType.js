@@ -36,7 +36,7 @@ export const artworkType = defineType({
       name: 'description',
       title: 'Description',
       type: 'text',
-    }),
+im    }),
     defineField({
     name: 'projects',
     title: 'Projects',

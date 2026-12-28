@@ -12,7 +12,7 @@ import { Masonry } from 'react-plock'
 import { motion } from 'motion/react'
 
 
-export default function SelectedImageComponent({ componentWidth, arts }) {
+export default function SelectedImageComponent({ componentWidth, arts,  selectedArtworkRef }) {
   const selectedIndex = useArtworkStore((state) => state.selectedIndex)
   const selected = arts[selectedIndex]
   
@@ -29,9 +29,10 @@ const setSelectedPackImage = useArtworkStore((state)=>state.setSelectedPackImage
 const displayedImage = selectedPackImage || selected
 //either the pack thumbnail image or the normal selected picture
 
+
   return (
     <>
-      <div
+      <div ref={selectedArtworkRef}
         className={`${componentWidth} flex flex-wrap gap-8 md:gap-0 content-end items-end justify-center`}
       >
         <div className={`w-full  flex justify-center md:justify-end  ${isWide && !isPack ? 'items-end' : 'items-center'} ${isWidePack ?'md:w-full': isPack ? 'lg:w-2/3' : 'md:w-1/2'}`}>
