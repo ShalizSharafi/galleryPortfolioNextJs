@@ -33,7 +33,7 @@ const displayedImage = selectedPackImage || selected
   return (
     <>
       <div ref={selectedArtworkRef}
-        className={`${componentWidth} flex flex-wrap gap-8 md:gap-0 content-end items-end justify-center`}
+        className={`${componentWidth} scroll-mt-40 flex flex-wrap gap-8 md:gap-0 content-end items-end justify-center`}
       >
         <div className={`w-full  flex justify-center md:justify-end  ${isWide && !isPack ? 'items-end' : 'items-center'} ${isWidePack ?'md:w-full': isPack ? 'lg:w-2/3' : 'md:w-1/2'}`}>
 

@@ -6,7 +6,7 @@ import PageTitle from '@/components/ui/utilities/PageTitle'
 import ProjectDescription from '@/components/ui/utilities/ProjectDescription'
 import { useArtworkStore } from '@/app/store/artworkStore'
 import ProjectDetails from '../ProjectDetails'
-  import React, { useRef } from 'react'
+import { useRef } from 'react'
 
 
 export default function ProjectLayout({arts,pageTitle,projectDesc,ProjectLocation,projectDate}) {
